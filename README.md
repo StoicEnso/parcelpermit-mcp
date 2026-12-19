@@ -81,6 +81,13 @@ claude mcp add --transport http parcelpermit https://parcelpermit.com/mcp
 - **Research Guide:** [Municipal Building Permit APIs Across 20 US Metros](https://parcelpermit.com/guides/municipal-building-permit-apis-20-metros)
 - **Open Dataset (CC BY 4.0):** [StoicEnso/us-metro-building-permits-dataset (CC BY 4.0)](https://github.com/StoicEnso/us-metro-building-permits-dataset)
 
+## Video Walkthroughs
+
+Channel: [ParcelPermit on YouTube (`@ParcelPermitApp`)](https://www.youtube.com/channel/UCCuKNoPJjGQOBPkbhyMf8uw)
+
+- [Best Building Permit Lead Databases Across 20 US Metros (2027)](https://youtu.be/90TuHS3bO3o) (20-metro schema comparison, free `/leads` lookup, Remote MCP connector, and open dataset overview)
+- [Find Fresh $100k+ Contractor Permits Before Competitors #shorts](https://youtube.com/shorts/OQeLNI16EPE) (60-second Short covering fresh municipal permit filings and free `/leads` search)
+
 ## Example prompts
 
 - "Look up recent building permits in austin for ZIP 78704 and include the official city source URLs."
