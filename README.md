@@ -1,5 +1,7 @@
 # ParcelPermit MCP server
 
+[![ParcelPermit MCP connector](https://glama.ai/mcp/connectors/com.parcelpermit/permits-radar/badges/score.svg)](https://glama.ai/mcp/connectors/com.parcelpermit/permits-radar)
+
 Search public US building permits, declared project valuations, contractor permit histories, and municipal zoning districts across 20 major US metros directly from your AI assistant or agent.
 
 Every response includes source freshness status (`sourceStatus`) and direct municipal `.gov` source URLs when available so commercial contractors, brokers, developers, and analysts can verify filings against official city records.
@@ -39,6 +41,45 @@ In Claude (Settings -> Connectors -> Add custom connector), ChatGPT, Cursor, VS 
 ## Supported US Metros (20)
 
 `nyc`, `chicago`, `austin`, `seattle`, `san-francisco`, `los-angeles`, `dallas`, `denver`, `new-orleans`, `boston`, `philadelphia`, `miami-dade`, `charlotte`, `nashville`, `minneapolis`, `washington-dc`, `fort-worth`, `columbus`, `phoenix`, `cincinnati`
+
+## Client Setup Snippets
+
+### Cursor / Windsurf / Antigravity (`mcp_config.json`)
+
+```json
+{
+  "mcpServers": {
+    "parcelpermit": {
+      "url": "https://parcelpermit.com/mcp"
+    }
+  }
+}
+```
+
+### VS Code (`.vscode/mcp.json`)
+
+```json
+{
+  "servers": {
+    "parcelpermit": {
+      "type": "http",
+      "url": "https://parcelpermit.com/mcp"
+    }
+  }
+}
+```
+
+### Claude Code
+
+```bash
+claude mcp add --transport http parcelpermit https://parcelpermit.com/mcp
+```
+
+## Open Dataset, Research Guide & Glama Listing
+
+- **Glama Connector:** [https://glama.ai/mcp/connectors/com.parcelpermit/permits-radar](https://glama.ai/mcp/connectors/com.parcelpermit/permits-radar) (inspect tool quality score and test live via MCP Inspector)
+- **Research Guide:** [Municipal Building Permit APIs Across 20 US Metros](https://parcelpermit.com/guides/municipal-building-permit-apis-20-metros)
+- **Open Dataset (CC BY 4.0):** [StoicEnso/us-metro-building-permits-dataset (CC BY 4.0)](https://github.com/StoicEnso/us-metro-building-permits-dataset)
 
 ## Example prompts
 
