@@ -12,6 +12,8 @@ Every response includes source freshness status (`sourceStatus`) and direct muni
 - **API (OpenAPI 3.1):** https://parcelpermit.com/openapi.json
 - **Agent Skill:** https://parcelpermit.com/SKILL.md
 - **Server Card:** https://parcelpermit.com/.well-known/mcp.json
+- **MCP Server Card (SEP-1649):** https://parcelpermit.com/.well-known/mcp/server-card.json
+- **Google A2A Agent Card:** https://parcelpermit.com/.well-known/agent.json (alias: https://parcelpermit.com/.well-known/agent-card.json)
 - **Glama Connector:** https://glama.ai/mcp/connectors/com.parcelpermit/permits-radar
 - **LLM Reference:** https://parcelpermit.com/llms.txt
 
