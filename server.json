@@ -1,0 +1,39 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.parcelpermit/permits-radar",
+  "title": "ParcelPermit",
+  "description": "Public US building permits, contractor permit histories, and zoning districts across 20 US metros.",
+  "version": "1.0.0",
+  "websiteUrl": "https://parcelpermit.com",
+  "repository": {
+    "url": "https://github.com/StoicEnso/parcelpermit-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://parcelpermit.com/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://parcelpermit.com/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "authentication": "none",
+      "readOnly": true,
+      "toolCount": 3,
+      "dataSource": "Municipal building permit and zoning open-data portals across 20 US metros (Socrata, ArcGIS, CKAN, Carto)",
+      "serverCard": "https://parcelpermit.com/.well-known/mcp.json",
+      "glamaCard": "https://parcelpermit.com/.well-known/glama.json",
+      "openapi": "https://parcelpermit.com/openapi.json",
+      "skill": "https://parcelpermit.com/SKILL.md"
+    }
+  }
+}

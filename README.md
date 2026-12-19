@@ -1,0 +1,53 @@
+# ParcelPermit MCP server
+
+Search public US building permits, declared project valuations, contractor permit histories, and municipal zoning districts across 20 major US metros directly from your AI assistant or agent.
+
+Every response includes source freshness status (`sourceStatus`) and direct municipal `.gov` source URLs when available so commercial contractors, brokers, developers, and analysts can verify filings against official city records.
+
+- **Endpoint (Streamable HTTP):** `https://parcelpermit.com/mcp`
+- **Auth:** none required for read-only public access (30 req/min/IP).
+- **Registry ID:** `com.parcelpermit/permits-radar`
+- **API (OpenAPI 3.1):** https://parcelpermit.com/openapi.json
+- **Agent Skill:** https://parcelpermit.com/SKILL.md
+- **Server Card:** https://parcelpermit.com/.well-known/mcp.json
+- **Glama Connector:** https://glama.ai/mcp/connectors/com.parcelpermit/permits-radar
+- **LLM Reference:** https://parcelpermit.com/llms.txt
+
+## Connect
+
+In Claude (Settings -> Connectors -> Add custom connector), ChatGPT, Cursor, VS Code, or any MCP client supporting Streamable HTTP (`2025-03-26`), add a remote server with the URL `https://parcelpermit.com/mcp`.
+
+```json
+{
+  "mcpServers": {
+    "parcelpermit": {
+      "type": "http",
+      "url": "https://parcelpermit.com/mcp"
+    }
+  }
+}
+```
+
+## Tools (3, all read-only)
+
+| Tool | What it does |
+| :--- | :--- |
+| `lookup_metro_permits` | Look up current public building permits for a supported US metro or ZIP code (`metro`, optional `query`). Returns `sourceStatus`, `syncedLabel`, and up to 20 normalized permit records with municipal source links. |
+| `contractor_permit_history` | Read public permit filing history for a contractor name in one supported metro (`metro`, `contractor`). Returns `source` (`database` or `verified_snapshot`) and up to 20 matching records. |
+| `zoning_summary` | Read municipal zoning district details near an address or ZIP code (`metro`, `query`). Returns `sourceStatus` and direct municipal source links. |
+
+## Supported US Metros (20)
+
+`nyc`, `chicago`, `austin`, `seattle`, `san-francisco`, `los-angeles`, `dallas`, `denver`, `new-orleans`, `boston`, `philadelphia`, `miami-dade`, `charlotte`, `nashville`, `minneapolis`, `washington-dc`, `fort-worth`, `columbus`, `phoenix`, `cincinnati`
+
+## Example prompts
+
+- "Look up recent building permits in austin for ZIP 78704 and include the official city source URLs."
+- "Check public zoning details for 60614 in chicago and note whether the data is live or snapshot."
+- "Pull contractor permit history in nyc for a named general contractor before bidding."
+
+## Agent Skill
+
+This repository includes `SKILL.md` for Agent Skills compatible clients and `package.json` metadata alongside `mcp.json` and `server.json`.
+
+Operated by **Luli Labs Limited** (UK Company No. 16050221), an independent public-record platform not affiliated with any municipal building department. Contact: hello@parcelpermit.com.

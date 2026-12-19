@@ -1,0 +1,25 @@
+{
+  "name": "parcelpermit-permits-radar-mcp",
+  "version": "1.0.0",
+  "protocolVersion": "2025-03-26",
+  "description": "Read-only US building permit, contractor permit history, and municipal zoning lookups across 20 major US metros.",
+  "publisher": {
+    "name": "Luli Labs Limited",
+    "companyNumber": "16050221",
+    "website": "https://parcelpermit.com",
+    "contact": "hello@parcelpermit.com"
+  },
+  "mcpServers": {
+    "parcelpermit": {
+      "type": "http",
+      "url": "https://parcelpermit.com/mcp"
+    }
+  },
+  "openapi": "https://parcelpermit.com/openapi.json",
+  "skill": "https://parcelpermit.com/SKILL.md",
+  "tools": [
+    "lookup_metro_permits",
+    "contractor_permit_history",
+    "zoning_summary"
+  ]
+}

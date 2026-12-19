@@ -1,0 +1,20 @@
+{
+  "name": "parcelpermit-mcp",
+  "version": "1.0.0",
+  "description": "Hosted read-only Remote MCP server metadata and Agent Skill for US building permits, contractor histories, and zoning districts across 20 major US metros.",
+  "homepage": "https://parcelpermit.com",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/StoicEnso/parcelpermit-mcp.git"
+  },
+  "author": "Luli Labs Limited <hello@parcelpermit.com>",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "building-permits",
+    "zoning",
+    "construction-data",
+    "municipal-open-data"
+  ]
+}
