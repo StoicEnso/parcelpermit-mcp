@@ -81,6 +81,9 @@ claude mcp add --transport http parcelpermit https://parcelpermit.com/mcp
 
 - **Glama Connector:** [https://glama.ai/mcp/connectors/com.parcelpermit/permits-radar](https://glama.ai/mcp/connectors/com.parcelpermit/permits-radar) (inspect tool quality score and test live via MCP Inspector)
 - **Research Guide:** [Municipal Building Permit APIs Across 20 US Metros](https://parcelpermit.com/guides/municipal-building-permit-apis-20-metros)
+- **Remote MCP Setup Guide:** [Building Permit Remote MCP Server Guide](https://parcelpermit.com/guides/building-permit-remote-mcp-server)
+- **Exclusive Metro Feeds:** [Exclusive Trade Metro Feed](https://parcelpermit.com/exclusive-trade-metro-feed)
+- **Commercial Trade Hubs:** [Commercial TI Leads](https://parcelpermit.com/commercial-ti-leads) | [Solar Permit Leads](https://parcelpermit.com/solar-permit-leads) | [Commercial Roofing Permit Leads](https://parcelpermit.com/commercial-roofing-permit-leads)
 - **Open Dataset (CC BY 4.0):** [StoicEnso/us-metro-building-permits-dataset (CC BY 4.0)](https://github.com/StoicEnso/us-metro-building-permits-dataset)
 
 ## Video Walkthroughs
