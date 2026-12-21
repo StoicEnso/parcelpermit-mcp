@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.parcelpermit/permits-radar",
   "title": "ParcelPermit",
-  "description": "Public US building permits, contractor permit histories, and zoning districts across 20 US metros.",
-  "version": "1.0.0",
-  "websiteUrl": "https://parcelpermit.com",
+  "description": "Free zero-auth US building permit remote MCP server across 20 US metros: permits & zoning data.",
+  "version": "1.0.1",
+  "websiteUrl": "https://parcelpermit.com/guides/building-permit-remote-mcp-server",
   "repository": {
     "url": "https://github.com/StoicEnso/parcelpermit-mcp",
     "source": "github"
@@ -26,10 +26,11 @@
   ],
   "_meta": {
     "io.modelcontextprotocol.registry/publisher-provided": {
-      "authentication": "none",
+      "authentication": "none (public read-only remote MCP)",
       "readOnly": true,
       "toolCount": 3,
       "dataSource": "Municipal building permit and zoning open-data portals across 20 US metros (Socrata, ArcGIS, CKAN, Carto)",
+      "docs": "https://parcelpermit.com/docs",
       "serverCard": "https://parcelpermit.com/.well-known/mcp.json",
       "glamaCard": "https://parcelpermit.com/.well-known/glama.json",
       "openapi": "https://parcelpermit.com/openapi.json",
