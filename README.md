@@ -94,6 +94,7 @@ Channel: [ParcelPermit on YouTube (`@ParcelPermitApp`)](https://www.youtube.com/
 - [Find Fresh $100k+ Contractor Permits Before Competitors #shorts](https://youtube.com/shorts/OQeLNI16EPE) (60-second Short covering fresh municipal permit filings and free `/leads` search)
 - [Free US Building Permit Remote MCP Server (20 Metros, Zero API Key Required)](https://www.youtube.com/watch?v=aELUgTMZjj4) (zero-API-key Remote MCP setup across 20 US metros for Claude Code, Cursor, and AI agents)
 - [Commercial HVAC Building Permit Leads & 20-Metro Municipal Permit API (ParcelPermit)](https://www.youtube.com/watch?v=NSRm_JOuSYQ) (walkthrough of [commercial HVAC permit leads](https://parcelpermit.com/commercial-hvac-permit-leads) and the [20-metro municipal building permit API guide](https://parcelpermit.com/guides/municipal-building-permit-apis-20-metros))
+- [Commercial Tenant Improvement Permit Leads San Francisco (Live SF DBI Filings, 2 Seats Max)](https://www.youtube.com/watch?v=dPGCxMWh7AI) (walkthrough of [San Francisco commercial TI permit leads](https://parcelpermit.com/leads/san-francisco/commercial-ti) with live SF DBI filings and a 2-seat metro cap)
 
 ## Example prompts
 
